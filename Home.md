@@ -1,2 +1,4 @@
 Welcome to the Nowcasting-Techsprint wiki!
-[BISIH SupTech AI symposium - Nowcasting 2024-10-02.pptx](https://github.com/user-attachments/files/17216859/BISIH.SupTech.AI.symposium.-.Nowcasting.2024-10-02.pptx)
+
+![image](https://github.com/user-attachments/assets/5bdafcfd-2382-4be4-80f9-d42c677c81ca)
+
