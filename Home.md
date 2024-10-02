@@ -12,5 +12,5 @@ Going after the name of Flowcast, our tool extends the application of Machine Le
 
 Despite the model's complexity and the traditional resistance to new tools' adoption of supervisors and regulators, we are confident the model's backtesting with historical data and its future enhancements (e.g., adding textual/unstructured data and increasing nowcast frequency to daily) will pave the way towards full buy-in.
 
-![image](https://github.com/user-attachments/assets/5bdafcfd-2382-4be4-80f9-d42c677c81ca)
+![IMG_0163](https://github.com/user-attachments/assets/c41a52c1-29db-4841-ba4e-52d56b390b81)
 
