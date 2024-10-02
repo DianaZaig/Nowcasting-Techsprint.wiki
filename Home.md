@@ -1,4 +1,13 @@
 Welcome to the Nowcasting-Techsprint wiki!
 
+According to the 2020 IMF's Global Financial Stability Report (GFSR), there were 144 bank crises globally between 2010 and 2019. Of these, 34 (23.6%) were classified as "liquidity crises," which are defined as crises that arise from a sudden and significant reduction in a bank's liquidity, often due to a loss of confidence or a sudden increase in withdrawals.
+
+While banks are obliged to report liquidity indicators and balance sheet metrics on a quarterly basis, supervisors around the world would greatly benefit from even more timely insights.
+
+WHAT IF every supervisor could get an estimate of relevant liquidity indicators for each supervised institution every week through a reliable predictive model providing actionable monitoring of banks' liquidity and eventually ensuring banks runs can be prevented?
+
+HOW MIGHT WE empower supervisors to go beyond traditional time series modelling and build on novel data sources in order to fill the information gap between reporting dates without posing excessive regulatory burden on banks? 
+
+
 ![image](https://github.com/user-attachments/assets/5bdafcfd-2382-4be4-80f9-d42c677c81ca)
 
