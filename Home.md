@@ -8,6 +8,8 @@ WHAT IF every supervisor could get an estimate of relevant liquidity indicators 
 
 HOW MIGHT WE empower supervisors to go beyond traditional time series modelling and build on novel data sources in order to fill the information gap between reporting dates without posing excessive regulatory burden on banks? 
 
+This study extends the application of Machine Learning in banking risk management and the Temporal Fusion Transformer (TFT) model we are proposing aims to solve BASEL’s and Liquidity Risk frameworks’ limitations in assessing Liquidity Risk and its benchmark performance with more traditional industry metrics enables adoptions and implementation.
+
 
 ![image](https://github.com/user-attachments/assets/5bdafcfd-2382-4be4-80f9-d42c677c81ca)
 
